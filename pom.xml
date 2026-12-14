@@ -4,7 +4,7 @@
   <parent>
     <groupId>io.quarkiverse</groupId>
     <artifactId>quarkiverse-parent</artifactId>
-    <version>20</version>
+    <version>26</version>
   </parent>
   <groupId>io.quarkiverse.logging.cloudwatch</groupId>
   <artifactId>quarkus-logging-cloudwatch-parent</artifactId>
@@ -24,13 +24,11 @@
   <properties>
     <compiler-plugin.version>3.8.1</compiler-plugin.version>
     <maven.compiler.parameters>true</maven.compiler.parameters>
-    <maven.compiler.source>17</maven.compiler.source>
-    <maven.compiler.target>17</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <quarkus.version>3.31.2</quarkus.version>
-    <awssdk.version>2.41.22</awssdk.version>
-    <aws.common.version>3.14.1</aws.common.version>
+    <quarkus.version>4.0.2</quarkus.version>
+    <awssdk.version>2.60.1</awssdk.version>
+    <aws.common.version>4.2.0</aws.common.version>
   </properties>
   <dependencyManagement>
     <dependencies>
